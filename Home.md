@@ -1,4 +1,3 @@
-[TOC]
 # 1. 配置git
 ## 1.1 用户信息
 `$ git config --global user.name "John Doe"`  
